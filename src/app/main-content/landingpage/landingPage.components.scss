@@ -1,0 +1,27 @@
+
+
+h1 {
+  font-size: 60px;
+    color: white;
+}
+
+h2 {
+  font-size: 32px;
+    color: white;
+    margin-bottom: 20%;
+}
+
+div {
+  width: 100;
+}
+
+section {
+    height: 100vh;
+    background-size: cover ;
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+    flex-direction: column;
+      display: flex;
+    align-items: center;
+    background-image:url('./../../../assets/img/1_hero/JPG/hero_bg.jpg') ;
+}

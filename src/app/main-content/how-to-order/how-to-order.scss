@@ -1,0 +1,39 @@
+.order {
+    font-family: "Raleway", cursive;
+    font-weight: bold;
+    font-size: 80px;
+    color: #9F0908;
+    display: flex;
+    justify-content: center;
+    padding-top: 120px;
+    margin: 0%;
+}
+
+
+.food {
+    display: flex;
+    justify-content: space-evenly;
+    padding-bottom: 72px;
+    padding-top: 72px;
+    gap: 64px;
+    
+}
+
+
+.foodcontainer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+    padding-top: 64px;
+    gap: 16px;
+    
+   
+}
+
+
+h3 {
+font-family: "Economica";
+  font-size: 56px;
+  padding-top: 16px;
+}

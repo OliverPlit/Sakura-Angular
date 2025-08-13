@@ -1,0 +1,22 @@
+.containerfooter {
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 144px;
+    padding-right: 180px;
+    padding-left: 180px;
+
+}
+
+
+.containerlogos {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+
+a {
+    color: white;
+}
